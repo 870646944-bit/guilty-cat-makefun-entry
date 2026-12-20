@@ -2,7 +2,8 @@
 """Entry program for the make.fun bounty 'Caught Red-Handed: The Guilty Cat'.
 
 It takes the funny photo-style image shipped in this repository
-(cat.webp, 1408x1760) and writes it out as one image to /output/entry.png,
+(media-generation-a-funny-photo-style-image-of-a-0-00869dde-f8bd-4937-9d92-0cb486fe790c.webp,
+1408x1760) and writes it out as one image to /output/entry.png,
 making sure the output is at least 1024x1024 pixels and no larger than 1 MiB.
 
 The picture itself was generated beforehand and reviewed by the entrant:
@@ -15,7 +16,10 @@ import shutil
 import subprocess
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SOURCE = os.path.join(HERE, "cat.webp")
+SOURCE = os.path.join(
+    HERE,
+    "media-generation-a-funny-photo-style-image-of-a-0-00869dde-f8bd-4937-9d92-0cb486fe790c.webp",
+)
 OUTPUT = "/output/entry.png"
 MAX_BYTES = 1024 * 1024  # 1 MiB
 MIN_SIDE = 1024
